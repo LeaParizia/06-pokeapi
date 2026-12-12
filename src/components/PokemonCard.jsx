@@ -1,0 +1,36 @@
+const PokemonCard = () => {
+  return (
+    <article className="bg-white mt-8 rounded-2xl overflow-hidden max-w-sm mx-auto">
+      <div className="bg-slate-200 p-6">
+        <span className="self-end"
+        >#0000
+        </span>
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/1.png" 
+        alt="bulbasaur" 
+        className="w-44 h-48 object-contain"/>
+      </div>
+      <h3 
+      className="text-2xl font-extrabold text-slate-800"
+      >Bulbasaur</h3>
+      {/* badges del tipo*/ }
+      <div>
+        <span className="bg-green-300 py-1 px-3 rounded-full mx-1 uppercase font-bold text-sm">
+        grass
+      </span>
+      <span className="bg-purple-400 py-1 px-3 rounded-full uppercase font-bold text-sm">
+        poison
+      </span>
+
+      </div>
+      {/* datos del pokemon*/ }
+      <div 
+      className="grid grid-cols-2 gap4 pt-4 border-t border-slate-500 text-sm">
+
+      </div>
+
+      
+    </article>
+  );
+};
+
+export default PokemonCard;
